@@ -33,8 +33,7 @@ body{
   border-bottom:3px solid var(--line);
   background:rgba(255,253,247,.86);
   backdrop-filter:blur(6px);
-  position:sticky;
-  top:0;
+  position:relative;
   z-index:10;
 }
 .brand{
