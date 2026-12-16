@@ -90,8 +90,8 @@ body{
 }
 
 /* ── 主区 ── */
-main{flex:1;width:min(1100px,92vw);margin:0 auto;padding:54px 0 70px}
-.hero{text-align:center;margin-bottom:56px}
+main{flex:1;width:min(1100px,92vw);margin:0 auto;padding:8px 0 70px}
+.hero{text-align:center;margin:34px 0 26px}
 .hero-mark{color:var(--ink);display:flex;justify-content:center;margin-bottom:6px}
 .hero-mark svg{
   filter:drop-shadow(5px 5px 0 rgba(17,17,17,.85));
