@@ -1,65 +1,121 @@
-<!doctype html>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
 <title>like IE · IE 专属页</title>
 <meta name="description" content="like IE — IE 专属页。Chromium Explorer 与 Mozilla Explorer 下载。">
 <link rel="icon" href="icons/ie.ico">
-<link rel="stylesheet" href="style.css">
+<style type="text/css">
+
+body{margin:0;padding:0;background:#f4f1e8;color:#111;font-family:"Microsoft YaHei","Segoe UI",Arial,sans-serif;font-size:14px;line-height:1.7}
+a{color:#1a4fa0}
+a:hover{color:#0c3a80}
+.topbar{border-bottom:3px solid #111;background:#fffdf7;padding:10px 20px;overflow:hidden;zoom:1}
+.topbar .brand{float:left;font-family:"Comic Sans MS","Segoe UI",sans-serif;font-size:22px;font-weight:bold;text-decoration:none;color:#111;border:3px solid #111;padding:1px 8px;background:#fff}
+.topbar .brand .dot{color:#2f6df6}
+.topbar .nav{float:right;padding-top:6px}
+.topbar .nav a{display:inline-block;margin-left:16px;font-weight:bold;font-size:14px;text-decoration:none;color:#111}
+.topbar .nav a:hover{color:#2f6df6;text-decoration:underline}
+.clear{clear:both;height:0;line-height:0;font-size:0}
+.wrap{width:960px;margin:0 auto;padding:22px 0 40px}
+.pagehead h1{font-family:"Comic Sans MS","Segoe UI",sans-serif;font-size:42px;font-weight:bold;margin:0;letter-spacing:-1px}
+.pagehead .sub{font-size:16px;font-weight:bold;color:#555;margin:4px 0 0}
+.pill{display:inline-block;font-size:11px;font-weight:bold;border:2px solid #111;padding:0 7px;background:#1a73e8;color:#fff;vertical-align:middle}
+table.products{border-collapse:separate;border-spacing:20px 0;margin:0 -20px;width:1020px}
+table.products td{vertical-align:top;width:33%}
+.pcard{background:#fffdf7;border:3px solid #111;padding:16px 18px}
+.pcard h3{font-family:"Comic Sans MS","Segoe UI",sans-serif;font-size:19px;margin:0 0 6px;font-weight:bold}
+.pcard p.desc{margin:0 0 10px;font-size:14px}
+.pcard .os{margin:8px 0 0;font-size:13px;font-weight:bold;color:#555}
+.pcard .status{display:block;margin-top:6px;font-size:13px;font-weight:bold;color:#e8572a}
+.btn{display:inline-block;border:2px solid #111;background:#fff;padding:4px 10px;font-weight:bold;font-size:13px;color:#111;text-decoration:none;margin:0 6px 6px 0;line-height:1.5}
+.btn:hover{background:#eef3ff;color:#111}
+.btn.primary{background:#1a73e8;color:#fff}
+.btn.primary:hover{background:#155fc9;color:#fff}
+.arch{display:inline-block;font-size:11px;font-weight:bold;border:2px solid #111;padding:0 5px;background:#fff;margin:0 4px 6px 0}
+.foot{border-top:3px solid #111;padding:12px 20px;text-align:center;font-size:13px;font-weight:bold;color:#555;background:#fffdf7}
+.foot a{color:#111}
+.foot .sep{margin:0 8px}
+
+.ieportal-wrap{width:960px;margin:0 auto;padding:22px 0 40px}
+table.ieportal-layout{border-collapse:separate;border-spacing:20px 0;width:1000px;margin:0 -20px}
+td.side{width:180px;vertical-align:top}
+td.main{vertical-align:top}
+.sidebox{background:#fffdf7;border:3px solid #111;padding:12px 14px}
+.sidebox h2{font-family:"Comic Sans MS","Segoe UI",sans-serif;font-size:15px;margin:0 0 6px}
+.sidebox a{display:block;padding:4px 6px;text-decoration:none;color:#111;font-weight:bold;font-size:14px}
+.sidebox a:hover{background:#eef3ff}
+.sidebox a.current{background:#1a73e8;color:#fff}
+.content{background:#fffdf7;border:3px solid #111;padding:20px 22px}
+.content h1{font-family:"Comic Sans MS","Segoe UI",sans-serif;font-size:30px;margin:0 0 4px}
+.content .tagline{font-size:14px;font-weight:bold;color:#555;margin:0 0 16px}
+table.prods{border-collapse:separate;border-spacing:16px 0;width:100%;margin:0 -16px;width:auto}
+table.prods td{vertical-align:top;width:50%}
+table.prods .pcard{padding:14px 16px}
+table.prods .pcard h3{font-size:17px}
+table.prods .pcard p.desc{font-size:13px}
+</style>
 </head>
-<body class="ieportal">
-<header class="topbar">
-  <a class="brand" href="index.html">
-    <span class="brand-mark">likeIE</span><span class="brand-dot">.</span>
-  </a>
-  <nav class="topnav" aria-label="主导航">
+<body>
+<div class="topbar">
+  <a class="brand" href="ie.html">likeIE<span class="dot">.</span></a>
+  <div class="nav">
     <a href="ie.html">IE 专属</a>
     <a href="index.html">首页</a>
     <a href="chromium-explorer.html">Chromium Explorer</a>
     <a href="mozilla-explorer.html">Mozilla Explorer</a>
-    <a href="https://github.com/like-IE" target="_blank" rel="noopener">GitHub</a>
-  </nav>
-</header>
-<main>
-  <div class="layout">
-    <aside>
-      <h2>IE 专门导航</h2>
-      <nav aria-label="IE 站内导航">
-        <a class="current" href="ie.html">首页</a>
-        <a href="chromium-explorer.html">Chromium Explorer</a>
-        <a href="mozilla-explorer.html">Mozilla Explorer</a>
-        <a href="index.html">关于</a>
-      </nav>
-    </aside>
-    <section class="content">
-      <h1>like IE</h1>
-      <p class="tagline">like IE, but it's not IE. / 像 IE，但也不是 IE。</p>
-      <div class="prods">
-        <article class="pcard">
-          <h3>Chromium Explorer</h3>
-          <p class="desc">支持 Win8.x Metro。</p>
-          <div class="dlrow">
-            <a class="btn primary" href="chromium-explorer.html">查看版本</a>
-            <a class="btn" href="chromium-explorer.html#download">下载页</a>
-          </div>
-        </article>
-        <article class="pcard">
-          <h3>Mozilla Explorer</h3>
-          <p class="desc">超强隐私保护，更好的下载体验。</p>
-          <div class="dlrow">
-            <a class="btn primary" href="mozilla-explorer.html">查看版本</a>
-            <a class="btn" href="mozilla-explorer.html#download">下载页</a>
-          </div>
-        </article>
-      </div>
-    </section>
+    <a href="https://github.com/like-IE" target="_blank">GitHub</a>
   </div>
-</main>
-<footer class="foot">
-  <span>© like IE 2026–2027</span>
-  <span class="sep">·</span>
+  <div class="clear"></div>
+</div>
+
+<div class="wrap">
+  <table class="ieportal-layout" cellpadding="0" cellspacing="0" border="0">
+    <tr>
+      <td class="side">
+        <div class="sidebox">
+          <h2>IE 专门导航</h2>
+          <a class="current" href="ie.html">首页</a>
+          <a href="chromium-explorer.html">Chromium Explorer</a>
+          <a href="mozilla-explorer.html">Mozilla Explorer</a>
+          <a href="index.html">关于</a>
+        </div>
+      </td>
+      <td class="main">
+        <div class="content">
+          <h1>like IE</h1>
+          <p class="tagline">like IE, but it's not IE. / 像 IE，但也不是 IE。</p>
+          <table class="prods" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td>
+                <div class="pcard">
+                  <h3>Chromium Explorer</h3>
+                  <p class="desc">支持 Win8.x Metro。</p>
+                  <a class="btn primary" href="chromium-explorer.html">查看版本</a>
+                  <a class="btn" href="chromium-explorer.html">下载页</a>
+                </div>
+              </td>
+              <td>
+                <div class="pcard">
+                  <h3>Mozilla Explorer</h3>
+                  <p class="desc">超强隐私保护，更好的下载体验。</p>
+                  <a class="btn primary" href="mozilla-explorer.html">查看版本</a>
+                  <a class="btn" href="mozilla-explorer.html">下载页</a>
+                </div>
+              </td>
+            </tr>
+          </table>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<div class="foot">
+  <span>&copy; like IE 2026&ndash;2027</span>
+  <span class="sep">&middot;</span>
   <a href="https://github.com/like-IE">GitHub</a>
-</footer>
+</div>
 </body>
 </html>
