@@ -172,3 +172,23 @@ main{flex:1;width:min(1100px,92vw);margin:0 auto;padding:8px 0 70px}
   .topnav a{font-size:13px}
   main{padding:34px 0 50px}
 }
+
+/* ── 项目状态公告 ── */
+.notice{
+  width:min(1100px,92vw);
+  margin:0 auto 8px;
+  padding:12px 18px;
+  border:3px solid var(--line);
+  border-radius:14px;
+  background:#fff3cd;
+  box-shadow:4px 4px 0 var(--line);
+  font-size:14px;
+  line-height:1.6;
+}
+.notice strong{
+  display:block;
+  font-size:15px;
+  margin-bottom:2px;
+  font-family:"Comic Sans MS","Segoe UI",sans-serif;
+}
+.notice p{margin:0;color:#5a4a1a}
